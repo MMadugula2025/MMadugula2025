@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm a Statistics and Data Science student at **UT Austin**!
+Hi! My name is Mahati Madugula and I am a student at **The University of Texas at Austin**, studying Statistics and Data Science and Computer Science.
 
 ## Top skills
 
