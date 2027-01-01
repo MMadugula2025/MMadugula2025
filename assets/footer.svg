@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="presentation">
+<style>.a{animation:s 9s linear infinite}.b{animation:s 14s linear infinite reverse}@keyframes s{to{transform:translateX(-600px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path class="b" fill="#D9A441" opacity=".6" d="M0 45 Q150 5 300 45 T600 45 T900 45 T1200 45 T1500 45 T1800 45 V90 H0Z"/>
+<path class="a" fill="#C8643C" d="M0 60 Q150 30 300 60 T600 60 T900 60 T1200 60 T1500 60 T1800 60 V90 H0Z"/>
+</svg>
